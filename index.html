@@ -4,7 +4,38 @@
   <meta charset="UTF-8">
   <title>Ma page test</title>
   <style>
-    body { font-family: sans-serif; text-align: center; margin-top: 50px; }
+    body {
+      font-family: sans-serif;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    .banniere {
+      background-image: url('https://zupimages.net/up/25/32/w9zo.png');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 80px 20px;
+      position: relative;
+    }
+
+    .banniere h1 {
+      margin: 0;
+      font-size: 36px;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+    }
+
+    .banniere p {
+      margin-top: 10px;
+      font-size: 18px;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+    }
+
+    .contenu {
+      margin-top: 50px;
+    }
+
     button {
       background-color: #4285F4;
       color: white;
@@ -17,7 +48,16 @@
   </style>
 </head>
 <body>
-  <h1>Bienvenue sur ma page test</h1>
-  <button onclick="window.location.href='https://example.com/page2.html'">Aller à la page 2</button>
+
+  <div class="banniere">
+    <h1>Bienvenue sur mon site</h1>
+    <p>Explorez mes projets et mes idées</p>
+  </div>
+
+  <div class="contenu">
+    <h2>Ma page test</h2>
+    <button onclick="window.location.href='https://example.com/page2.html'">Aller à la page 2</button>
+  </div>
+
 </body>
 </html>
