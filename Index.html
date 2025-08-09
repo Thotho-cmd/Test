@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accueil</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Quicksand', sans-serif;
+      margin: 0;
+      background-color: #f9f9f9;
+    }
+
+	/* Début Menu Horizontal */
+		.horizontal-menu {
+		  position: fixed;
+		  top: 0;
+		  left: 0;
+		  width: 100%;
+		  background-color: #ffffffcc;
+		  border-bottom: 1px solid #ddd;
+		  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+		  z-index: 1000;
+		}
+
+		.menu-content {
+		  display: flex;
+		  align-items: center;
+		  justify-content: space-between;
+		  max-width: 1000px;
+		  margin: 0 auto;
+		  padding: 10px 20px;
+		}
+
+		.logo img {
+		  height: 40px;
+		  border-radius: 6px;
+		  box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+		}
+
+		.horizontal-menu ul {
+		  display: flex;
+		  list-style: none;
+		  margin: 0;
+		  padding: 0;
+		}
+
+		.horizontal-menu li {
+		  margin-left: 20px;
+		}
+
+		.horizontal-menu a {
+		  text-decoration: none;
+		  color: #333;
+		  font-weight: 600;
+		  transition: color 0.3s ease;
+		}
+
+		.horizontal-menu a:hover {
+		  color: orange;
+		}
+
+		body {
+		  padding-top: 70px;
+		}
+		
+	.menu-hidden {
+  transform: translateY(-100%);
+  transition: transform 0.3s ease;
+}	
+	/* Fin Menu Horizontal */
+	
+	
+	/* Début Bannière */
+		.banner {
+		  width: 100%;
+		  max-height: 300px;
+		  overflow: hidden;
+		  display: flex;
+		  align-items: center;
+		}
+
+		.banner img {
+		  width: 100%;
+		  height: auto;
+		  display: block;
+		}
+	/* Fin Bannière */
+
+
+.text-banner {
+  font-family: 'Quicksand', sans-serif;
+  font-size: 30px;
+  color: white;
+  font-weight: bold;
+  background-color: #8B4513; /* marron */
+  padding: 20px;
+  text-align: center;
+}
+
+	/* Début zone de texte */
+		.text-zone {
+		  padding: 30px 20px;
+		  max-width: 900px;
+		  margin: 0 auto;
+		  background-color: #fff;
+		  border-radius: 10px;
+		  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+		}
+	/* Fin zone de texte */
+
+	/* Début Première zone de texte */
+		.text-zone.primary h2 {
+		  font-family: 'Quicksand', sans-serif;
+		  font-size: 24px;
+		  font-weight: 600;
+		  margin-top: 10px;
+		  margin-bottom: 30px;
+		  color: red;
+		  text-align: center;
+		}
+
+		.text-zone.primary p {
+		  font-family: 'Quicksand', sans-serif;
+		  font-size: 18px;
+		  font-weight: 400;
+		  line-height: 1.6;
+		  margin-top: 10px;
+		  margin-bottom: 10px;
+		  color: #333;
+		  text-align: justify;
+		}
+	/* Fin Première zone de texte */
+
+	/* Début Seconde zone de texte */
+		.text-zone.secondary p {
+		  font-weight: 400;
+		  font-family: 'Quicksand', sans-serif;
+		  font-size: 14px;
+		  margin-top: 5px;
+		  margin-bottom: 5px;
+		  line-height: 1.6;
+		  color: #333;
+		  text-align: justify;
+		}
+	/* Fin Seconde zone de texte */
+	
+	/* Début Zone 6 Boutons */
+		.grid-wrapper {
+		  max-width: 900px;
+		  margin: 0 auto;
+		}
+
+		.image-grid {
+		  display: flex;
+		  flex-wrap: wrap;
+		  gap: 10px;
+		  padding: 10px;
+		  justify-content: center;
+		}
+		
+		.image-container {
+		  position: relative;
+		  width: calc(16.666% - 10px); /* 6 images per row */
+		}
+
+		@media (max-width: 1024px) {
+		  .image-container {
+			width: calc(25% - 10px); /* 4 images per row */
+		  }
+		}
+
+		@media (max-width: 768px) {
+		  .image-container {
+			width: calc(50% - 10px); /* 2 images per row */
+		  }
+		}
+
+		.image-container img {
+		  width: 100%;
+		  height: auto;
+		  border-radius: 8px;
+		  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+		  transition: transform 0.3s ease;
+		  display: block;
+		}
+
+		.image-container:hover img {
+		  transform: scale(1.05);
+		}
+
+		.caption {
+		  position: absolute;
+		  bottom: 8px;
+		  left: 8px;
+		  right: 8px;
+		  background: rgba(0, 0, 0, 0.6);
+		  color: #fff;
+		  padding: 10px;
+		  border-radius: 5px;
+		  font-size: 0.9em;
+		  text-align: center;
+		  opacity: 0;
+		  transition: opacity 0.3s ease;
+		}
+
+		.image-container:hover .caption {
+		  opacity: 1;
+		}
+
+		.caption button {
+		  margin-top: 8px;
+		  padding: 6px 12px;
+		  background-color: orange;
+		  color: white;
+		  border: none;
+		  border-radius: 4px;
+		  cursor: pointer;
+		  font-weight: 600;
+		  font-size: 0.85em;
+		  transition: background-color 0.3s ease;
+		}
+
+		.caption button:hover {
+		  background-color: darkorange;
+		}
+	/* Fin Zone 6 Boutons */
+
+	/* Debut Pied de Page */
+.footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  font-family: 'Quicksand', sans-serif;
+}
+
+.liens-footer {
+  font-size: 10px;
+  text-align: center;
+  margin-top: 5px;
+  font-family: 'Quicksand', sans-serif;
+}
+
+.liens-footer a {
+  color: white;
+  text-decoration: underline;
+  margin: 0 5px;
+}
+	/* Fin Pied de Page */
+
+	/* Debut Bloc Image à droite */
+		.blocright-container {
+		  display: flex;
+		  align-items: center;
+		  max-width: 900px;
+		  margin: 2rem auto;
+		  background-color: white;
+		  border-radius: 16px;
+		  overflow: hidden; /* pour que l'image respecte les bords arrondis */
+		  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* effet de profondeur */
+		}
+
+		.blocright-text {
+		  flex: 1;
+		  padding: 1rem;
+		  padding-right: 1rem;
+		}
+
+		.blocright-title {
+		  font-family: 'Quicksand', sans-serif;
+		  color: red;
+		  font-weight: bold;
+		}
+
+		.blocright-image {
+		  flex: 1;
+		}
+
+		.blocright-image img {
+		  width: 100%;
+		  height: auto;
+		  border-radius: 8px;
+		}
+	/* Fin Bloc Image à droite */
+	
+	/* Debut Bloc Image à gauche */
+		.blocleft-container {
+		  display: flex;
+		  align-items: center;
+		  max-width: 900px;
+		  margin: 2rem auto;
+		  background-color: white;
+		  border-radius: 16px;
+		  overflow: hidden; /* pour que l'image respecte les bords arrondis */
+		  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* effet de profondeur */
+		}
+
+		.blocleft-text {
+		  flex: 1;
+		  padding: 1rem;
+		  padding-right: 1rem;
+		}
+
+		.blocleft-title {
+		  font-family: 'Quicksand', sans-serif;
+		  color: red;
+		  font-weight: bold;
+		}
+
+		.blocleft-image {
+		  flex: 1;
+		}
+
+		.blocleft-image img {
+		  width: 100%;
+		  height: auto;
+		  border-radius: 8px;
+		}
+	/* Fin Bloc Image à gauche */	
+	
+  </style>
+  
+</head>
+
+<body>
+
+	<!-- Debut Menu Horizontal -->
+		<nav class="horizontal-menu">
+			<div class="menu-content">
+				<div class="logo">
+					<img src="Logos/Logo_Full.png" alt="Logo" />
+				</div>
+				<ul>
+					<li><a href="#accueil">Accueil</a></li>
+					<li><a href="#ramonage">Ramonage</a></li>
+				</ul>
+			</div>
+		</nav>
+	<!-- Fin Menu Horizontal -->
+
+	<!-- Debut Banner -->
+		<div class="banner" id="accueil">
+			<img src="Banners/Accueil.png" alt="Bannière">
+		</div>
+	<!-- Fin Banner -->
+
+<div class="text-banner">
+  Ramoneurs Couvreurs charpentiers à Melun.
+</div>
+
+<br>
+
+	<!-- Début Première zone de texte -->
+		<div class="text-zone primary">
+			<h2>MRB Bat, pour vos projets de ramonage, de toiture, de maçonnerie ou de zinguerie en Seine-et-Marne</h2>
+				<p>
+				
+					Située à Melun, MRB Bat est une entreprise spécialisée dans les travaux de rénovation.
+					Disposant de plus de 15 ans d’expérience dans le domaine, notre gérant, André Bonneau, a créé la société pour mettre son savoir-faire au service des particuliers et des professionnels.
+					Nous intervenons pour effectuer des projets de couverture, de zinguerie et de maçonnerie.
+					Faites-nous confiance pour réaliser tous vos travaux d’aménagement et de toiture dans les meilleures conditions.
+				</p>
+		</div>
+	<!-- Fin Première zone de texte -->
+<br>
+
+	<!-- Début Zone 6 boutons -->
+		<div class="grid-wrapper">
+			<div class="image-grid" id="ramonage">
+				<div class="image-container">
+					<img src="Icons/Icon_Chimney_sweep.png" alt="Ramonage">
+					<div class="caption">
+						Profiter de nos services<br>
+						<button onclick="location.href='https://google.com'">Découvrir</button>
+					</div>
+				</div>
+			  
+				<div class="image-container">
+					<img src="Icons/Icon_Roof.png" alt="Couverture">
+					<div class="caption">
+						Profiter de nos services<br>
+						<button onclick="location.href='https://google.com'">Découvrir</button>
+					</div>
+				</div>
+			  
+				<div class="image-container">
+					<img src="Icons/Icon_Masonry.png" alt="Maçonnerie">
+					<div class="caption">
+						Profiter de nos services<br>
+						<button onclick="location.href='https://google.com'">Découvrir</button>
+					</div>
+				</div>
+				
+				<div class="image-container">
+					<img src="Icons/Icon_Zincwork.png" alt="Zinguerie">
+					<div class="caption">
+						Profiter de nos services<br>
+						<button onclick="location.href='https://google.com'">Découvrir</button>
+					</div>
+				</div>
+				
+				<div class="image-container">
+					<img src="Icons/Icon_Reviews.png" alt="Avis">
+					<div class="caption">
+						Consulter les avis<br>
+						<button onclick="location.href='https://google.com'">Accéder</button>
+					</div>
+				</div>
+			  
+				<div class="image-container">
+					<img src="Icons/Icon_Contact.png" alt="Conctact">
+					<div class="caption">
+						Nous contacter<br>
+						<button onclick="location.href='https://google.com'">Accéder</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	<!-- Fin Zone 6 boutons -->
+
+	<!-- Début Bloc Ramonage (Image à droite) -->
+	<div class="blocright-container">
+		<div class="blocright-text">
+			<h2 class="blocright-title">Ramonage</h2>
+			<p>
+				Pour le <strong>nettoyage de systèmes de chauffage</strong>, nous vous fournissons des services de qualité adaptés à vos besoins.<br><br>
+				Nous intervenons sur différents types d'équipements, tels que les inserts, les poêles et les chaudières à bois ou à gaz.<br><br>
+				Sollicitez-nous également pour le <strong>tubage de votre cheminée</strong> ou le changement de son chapeau !
+			</p>
+		</div>
+		<div class="blocright-image">
+			<img src="Images/Image_Chimney_sweep.png" alt="Ramonage">
+		</div>
+	</div>
+	<!-- Fin Bloc Ramonage (Image à droite) -->
+
+	<!-- Début Bloc Ramonage (Image à gauche) -->
+	<div class="blocleft-container">
+		<div class="blocleft-image">
+			<img src="Images/Image_Roof.png" alt="Couverture">
+		</div>
+		<div class="blocleft-text">
+			<h2 class="blocright-title">Couverture</h2>
+			<p>
+				Nous intervenons pour la <strong>mise en place de tous types toitures</strong>, avec expertise et minutie.<br><br>
+				Nous procédons aussi au traitement de charpentes et à la vérification de l'étanchéité de votre toit.<br><br>
+				De plus, le remplacement de tuiles, l'entretien de couvertures ainsi que la pose de fenêtres de toits font partie de nos services.
+			</p>
+		</div>
+	</div>
+	<!-- Fin Bloc Ramonage (Image à gauche) -->
+
+	
+<br>
+
+<footer class="footer">
+    <p>MRB BAT - 3 Rue de l'Eperon, 77000 MELUN - Tél : 06.88.41.49.24 - &copy; 2025 Tous droits réservés.</p>
+	<div class="liens-footer">
+		<a href="#accueil">Accueil</a> - <a href="#ramonage">Ramonage</a>
+	</div>
+
+</footer>
+
+<script>
+  let lastScrollTop = 0;
+  const menu = document.querySelector('.horizontal-menu');
+
+  window.addEventListener('scroll', function() {
+    let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+
+    if (scrollTop > lastScrollTop) {
+      // Scroll vers le bas → cacher le menu
+      menu.classList.add('menu-hidden');
+    } else {
+      // Scroll vers le haut → afficher le menu
+      menu.classList.remove('menu-hidden');
+    }
+
+    lastScrollTop = scrollTop <= 0 ? 0 : scrollTop; // Pour éviter les valeurs négatives
+  });
+</script>
+
+</body>
+</html>
